@@ -27,7 +27,9 @@ public class FizzBuzz implements Rule<Integer, String> {
 }
 ```
 
-Now, if we look at its definition we are transforming an `Integer` into a `String`. This will be the same for all of the rules in this program. Then we have three methods: `check(S)` returns a boolean to say whether this rule is to be applied to the input, `build(S, Transformer)` returns the target object, and `setProperties(T, S, Transformer)` which isn't used. It is probably important to note that in this type of transformation there is nothing one can do in the binding phase as a String in Java is an immutable object!
+Now, if we look at its definition we are transforming an `Integer` into a `String`. This will be the same for all of the rules in this program. Then we have three methods: `check(S)` returns a boolean to say whether this rule is to be applied to the input, `build(S, Transformer)` returns the target object, and `setProperties(T, S, Transformer)` which isn't used.
+
+It is probably important to note that in this type of transformation there is nothing one can do in the binding phase as a `String` in Java is an immutable object!
 
 To invoke it we need to setup a transformer with the rule, like so:
 
